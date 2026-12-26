@@ -2,7 +2,7 @@ version: "2"
 
 services:
   network-optimizer:
-    image: ghcr.io/ozark-connect/network-optimizer:2.12.9@sha256:12d998792fa9d9335d8e0ec30ee5b57c1fc0f346535a9f17532ed0cc1b79b607
+    image: ghcr.io/ozark-connect/network-optimizer:2.12.10@sha256:6b2506a68dea10ed9df21bb0e33c41d46315bff3a8e5b0927472e1e8e5288d84
     network_mode: host
     volumes:
       - data:/app/data
@@ -20,7 +20,7 @@ services:
       start_period: 60s
 
   speedtest:
-    image: ghcr.io/ozark-connect/speedtest:2.12.9@sha256:7b64ce6f8d594c183415bf07f3d2e4d536278ca53caef589e4cd2ff918cd8ca1
+    image: ghcr.io/ozark-connect/speedtest:2.12.10@sha256:f00d5621de88efe51e294e15fbb9ef8ac7407c6c5482eadd08624ee0ebe6f4a6
     ports:
       - "3000:3000"
 
